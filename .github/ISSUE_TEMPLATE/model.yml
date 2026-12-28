@@ -1,0 +1,11 @@
+name: Schedule model concern
+description: Report a constrained solver, timing or source discrepancy
+title: "[Model]: "
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Synthetic query and results
+      description: Specify fictional stop IDs, ready time, buffer, enabled lines, cap and exact expected/actual itinerary.
+    validations:
+      required: true
