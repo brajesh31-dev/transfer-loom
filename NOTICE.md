@@ -1,0 +1,5 @@
+# Independent project and attribution
+
+Transfer Loom is independently authored educational software. All timetable records, fictional stop/route names, SVG positions, line illustrations, logo, interface and explanatory text are original. No real transit feed, map tiles, logos, photos, protected media or participant project code/assets are distributed.
+
+The [official IISc CDPG Symposium 2025 page](https://dataforpublicgood.org.in/cdpg/symposium-2025/) describes the Bengaluru Multimodal Journey Challenge. Its competition data-sharing restrictions are respected: none of that dataset, accounts, confidential content or participant code is accessed or used. The public challenge idea is inspiration only; Transfer Loom is not an entry, award, affiliated service or actual journey planner. [GTFS Schedule Reference](https://gtfs.org/documentation/schedule/reference/) informs terminology, not data; this synthetic JSON is not a GTFS feed. See [source scope](docs/DATA.md). No license grant or release authorization is made by this notice.
