@@ -1,0 +1,10 @@
+{"schema":"transfer-loom-v1","synthetic":true,"town":"Fictional Loomtown","stops":[
+{"id":"west","label":"West Quay","x":55,"y":155},{"id":"market","label":"Market Square","x":150,"y":155},{"id":"hall","label":"Loom Hall","x":255,"y":155},{"id":"north","label":"North Court","x":150,"y":48},{"id":"east","label":"East Gate","x":445,"y":155},{"id":"garden","label":"Glass Garden","x":350,"y":225},{"id":"river","label":"River Depot","x":55,"y":260}],
+"routes":[
+{"id":"local","label":"L1 · Local tram","mode":"tram","stops":["west","market","hall","garden","east"],"offsets":[0,7,14,22,31],"starts":[480,510,540,570,600]},
+{"id":"north","label":"B2 · North bus","mode":"bus","stops":["west","north","hall"],"offsets":[0,5,10],"starts":[482,502,522,542,562,582,602]},
+{"id":"express","label":"T3 · Express tram","mode":"tram","stops":["hall","east"],"offsets":[0,6],"starts":[491,499,519,539,559,579,599,619]},
+{"id":"river","label":"B4 · River bus","mode":"bus","stops":["river","market","north","east"],"offsets":[0,6,13,25],"starts":[477,497,517,537,557,577,597,617]},
+{"id":"return","label":"T5 · Return tram","mode":"tram","stops":["east","garden","hall","market","west"],"offsets":[0,7,15,22,31],"starts":[485,515,545,575,605]},
+{"id":"link","label":"B6 · Hall link","mode":"bus","stops":["hall","river"],"offsets":[0,9],"starts":[495,525,555,585,615]}
+]}
