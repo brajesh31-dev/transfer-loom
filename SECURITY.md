@@ -1,0 +1,9 @@
+# Security
+
+Transfer Loom is a fictional static teaching app. It contains no real transport data, personal identity/location, backend, API key, payment, live schedule, booking, account, data upload, analytics or tracking. Its primary boundaries are the local network configuration, validated setting inputs, schedule/route algorithm, numeric SVG rendering, local CSV, and hosting supply chain.
+
+The loader validates fixed synthetic schema, stop/route IDs, numeric bounds, strictly increasing times and route stop ordering. Query controls and model validate known endpoints, whole-minute ranges, maximum boardings and included route IDs. An invalid file blocks the interactive workspace. All data labels are assigned via textContent; SVG attributes use validated finite positions and fixed styles. Content Security Policy restricts sources and connection origins to self, blocks object/forms/base rewrites. Hosting controls response-specific headers; no claim beyond actual configuration.
+
+Export occurs only on explicit action. It validates machine IDs and integer times, disallows formula-like identifiers, uses fixed column names and synthetic scope, creates a local Blob and revokes the object URL. No private or arbitrary user text is exported. Browser tests intercept Blob bytes to avoid actual filesystem download.
+
+CI uses full SHA-pinned actions, read-only checkout without persisted credentials, pinned QA library without scripts and existing hosted Chrome. Main-only Pages deployment alone receives Pages/OIDC permissions. CodeQL analyzes JavaScript and Actions; a hosted clean finding check is required before claiming it. No release, registry or license grant exists. For suspected vulnerabilities, use private repository reporting if enabled; otherwise request a private disclosure route without public exploit details, private data or credentials. This educational product is not real transport, accessibility or safety advice.
