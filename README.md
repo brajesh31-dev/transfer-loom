@@ -36,7 +36,7 @@ python3 -m http.server 8000 --directory site
 
 Open http://localhost:8000. The site uses native modules and a local JSON file, so direct file:// loading may not work. No runtime packages, backend, API keys, location, payment, transport account or real timetable service are required. A missing or invalid configuration triggers explicit retry and keeps the interactive planner hidden.
 
-The intended canonical site URL is https://brajesh31-dev.github.io/transfer-loom/. This is an intended project location, not confirmation of an actual deployment.
+The [live source preview](https://brajesh31-dev.github.io/transfer-loom/) is verified deployed; model inputs and all results are fictional.
 
 ## The synthetic timetable
 
@@ -88,9 +88,11 @@ CHROMIUM_PATH=/path/to/existing/chrome npm run test:browser
 
 Eleven Node and static tests passed, including independent exhaustive comparison across 264 queries, through-ride schedule expansion, transfer boundary, no-route and zero-leg edge cases, conservation of elapsed minutes, exact CSV Blob content and input/DOM/canonical checks.
 
-The native browser test includes eight responsive combinations (1280, 768, 390 and 320 CSS pixels × no-preference/reduced motion), actual alternate selection via keyboard, transfer-buffer change, route exclusion, boarding cap, departure-board empty state, late/no-route and same-stop states, swap, intercepted user-triggered CSV, configuration retry and HTTP 404. Local Chrome/Chromium was unavailable; hosted browser execution remains pending. No installer or alternate network path was attempted.
+The native browser test includes eight responsive combinations (1280, 768, 390 and 320 CSS pixels × no-preference/reduced motion), actual alternate selection via keyboard, transfer-buffer change, route exclusion, boarding cap, departure-board empty state, late/no-route and same-stop states, swap, intercepted user-triggered CSV, configuration retry and HTTP 404. Local Chrome/Chromium was unavailable; hosted browser execution passed using the existing runner executable. No installer or alternate network path was attempted.
 
 The pinned Pages workflow requires both test suites using the existing hosted Chrome binary and pinned QA library. Only checked site/ is uploaded, and main-only deploy receives Pages/OIDC permissions. Pinned CodeQL workflow analyzes JavaScript and Actions. No release or registry workflow or license grant is included.
+
+At exact source commit `fe3509ce3297d28b2b6289c1c98fb82f06b54e6e`, [Pages and native browser workflow](https://github.com/brajesh31-dev/transfer-loom/actions/runs/52239417570) and [CodeQL](https://github.com/brajesh31-dev/transfer-loom/actions/runs/52239417557) completed successfully. Actual reachable Pages returned nine of nine exact public file bytes, including the synthetic network, and an unknown route returned genuine HTTP 404. Live review confirmed the default fastest journey arrived 08:22 with two boardings versus 08:31 with one; increasing transfer buffer from 3 to 8 minutes changed fastest to 08:31 and explained the excluded 3-minute North Court connection. Four actual security alert lists showed zero open findings. These remain fictional results, not real travel advice.
 
 ## Documentation
 
