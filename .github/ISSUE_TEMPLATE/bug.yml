@@ -1,0 +1,11 @@
+name: Timetable workshop issue
+description: Report a reproducible interaction or accessibility problem
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Include fictional stops, model ready time, buffer, lines and browser/viewport. Do not provide actual travel or private data.
+    validations:
+      required: true
