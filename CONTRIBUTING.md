@@ -1,0 +1,5 @@
+# Contributing
+
+Improve verifiable educational schedule reasoning, interface usability, accessibility or documentation. Preserve the original fictional and privacy boundaries. Do not add real location input, live transport feeds, competition-restricted data, actual booking, private passenger records, copied participant work, official logos, map images or unsupported fare/safety/accessibility predictions.
+
+Changes to routing should state exact feasibility constraints, objectives, tie policy and whether current dominance assumptions still hold. Test algorithm changes against independent enumeration for small cases, and verify receipt and CSV from the same plan rather than duplicating timing logic. Preserve native labeled inputs and visible exact time/line output. Run npm test and native browser checks with authorized existing Chrome; record actual test results and unverified cases. Keep changes meaningful and focused. No artificial PRs, issues, branches or commit padding. Source preview does not grant release or redistribution rights.
